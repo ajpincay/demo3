@@ -1,0 +1,14 @@
+/Users/ajpincay/RiderProjects/RepasoPOO/RepasoPOO/bin/Debug/net10.0/RepasoPOO
+/Users/ajpincay/RiderProjects/RepasoPOO/RepasoPOO/bin/Debug/net10.0/RepasoPOO.deps.json
+/Users/ajpincay/RiderProjects/RepasoPOO/RepasoPOO/bin/Debug/net10.0/RepasoPOO.runtimeconfig.json
+/Users/ajpincay/RiderProjects/RepasoPOO/RepasoPOO/bin/Debug/net10.0/RepasoPOO.dll
+/Users/ajpincay/RiderProjects/RepasoPOO/RepasoPOO/bin/Debug/net10.0/RepasoPOO.pdb
+/Users/ajpincay/RiderProjects/RepasoPOO/RepasoPOO/obj/Debug/net10.0/RepasoPOO.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ajpincay/RiderProjects/RepasoPOO/RepasoPOO/obj/Debug/net10.0/RepasoPOO.AssemblyInfoInputs.cache
+/Users/ajpincay/RiderProjects/RepasoPOO/RepasoPOO/obj/Debug/net10.0/RepasoPOO.AssemblyInfo.cs
+/Users/ajpincay/RiderProjects/RepasoPOO/RepasoPOO/obj/Debug/net10.0/RepasoPOO.csproj.CoreCompileInputs.cache
+/Users/ajpincay/RiderProjects/RepasoPOO/RepasoPOO/obj/Debug/net10.0/RepasoPOO.dll
+/Users/ajpincay/RiderProjects/RepasoPOO/RepasoPOO/obj/Debug/net10.0/refint/RepasoPOO.dll
+/Users/ajpincay/RiderProjects/RepasoPOO/RepasoPOO/obj/Debug/net10.0/RepasoPOO.pdb
+/Users/ajpincay/RiderProjects/RepasoPOO/RepasoPOO/obj/Debug/net10.0/RepasoPOO.genruntimeconfig.cache
+/Users/ajpincay/RiderProjects/RepasoPOO/RepasoPOO/obj/Debug/net10.0/ref/RepasoPOO.dll

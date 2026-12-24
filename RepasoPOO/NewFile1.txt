@@ -1,0 +1,20 @@
+Registro de notas
+
+
+1: Matricular estudiante
+Ingrese el nombre: 
+Ingrese el apellido:
+Ingrese código del estudiante: 
+
+2: Registrar notas
+Ingrese el código del estudiante: 
+    Mostrar mensaje si no existe estudiante con ese código
+Ingrese nota participación en clase: (validar que sea un número entre 0 y 10)
+Ingrese nota deberes: (validar que sea un número entre 0 y 10)
+Ingrese nota lecciones: (validar que sea un número entre 0 y 10)
+Ingrese nota de Examen: (validar que sea un número entre 0 y 10)
+
+3: Imprimir notas 
+Angel Pincay    PART: 8     DEB: 9      LEC: 10     EXA: 10     PROM: XX.XX
+Estudiante 2    PART: 8     DEB: 9      LEC: 10     EXA: 10     PROM: XX.XX
+Estudiante 3    PART: 8     DEB: 9      LEC: 10     EXA: 10     PROM: XX.XX
